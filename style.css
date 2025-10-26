@@ -1,0 +1,27 @@
+body{
+    background-color: blueviolet;
+}
+
+h1{
+    color:rgb(13, 8, 1);
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+button{
+    height: 600px;
+    width:625px;
+    border: 2px solid black;
+    text-align: center;
+}
+
+#one{
+    background-image: url("ttt_logo.jpeg");
+    background-size: cover;
+    border: 2px solid black;
+}
+
+#two {
+    background-image: url("rps_logo.jpeg");
+    background-size: cover;
+}
